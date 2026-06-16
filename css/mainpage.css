@@ -1,0 +1,15 @@
+.links {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+}
+
+#mascot_peeking {
+	width: 300px;
+}
+
+@media (max-width: 1107px) {
+	.links {
+		flex-wrap: wrap;
+	}
+}
